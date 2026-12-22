@@ -9,6 +9,18 @@
 3. **Concept Coach & Mastery Tracking:** Spaced-repetition study planner with live mastery tracking.
 4. **Rubric-Aware Feedback Engine:** Anti-cheat by design, and provides real-time rubric feedback on essays and code.
 
+## Screenshots
+
+![LEAP X screenshot 1](./IMG-20261223-WA0000.jpg)
+
+![LEAP X screenshot 2](./IMG-20261223-WA0001.jpg)
+
+![LEAP X screenshot 3](./IMG-20261223-WA0002.jpg)
+
+![LEAP X screenshot 4](./IMG-20261223-WA0003.jpg)
+
+![LEAP X screenshot 5](./IMG-20261223-WA0004.jpg)
+
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion
