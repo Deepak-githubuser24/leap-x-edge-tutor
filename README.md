@@ -11,15 +11,11 @@
 
 ## Screenshots
 
-![LEAP X screenshot 1](./IMG-20261223-WA0000.jpg)
-
-![LEAP X screenshot 2](./IMG-20261223-WA0001.jpg)
-
-![LEAP X screenshot 3](./IMG-20261223-WA0002.jpg)
-
-![LEAP X screenshot 4](./IMG-20261223-WA0003.jpg)
-
-![LEAP X screenshot 5](./IMG-20261223-WA0004.jpg)
+| | |
+|---|---|
+| <img src="./IMG-20261223-WA0000.jpg" alt="LEAP X learning dashboard" width="280"><br>**Learning Dashboard** | <img src="./IMG-20261223-WA0001.jpg" alt="LEAP X voice tutor" width="280"><br>**Voice Tutor** |
+| <img src="./IMG-20261223-WA0002.jpg" alt="LEAP X concept coaching" width="280"><br>**Concept Coaching** | <img src="./IMG-20261223-WA0003.jpg" alt="LEAP X progress tracking" width="280"><br>**Progress Tracking** |
+| <img src="./IMG-20261223-WA0004.jpg" alt="LEAP X feedback engine" width="280"><br>**Feedback Engine** | |
 
 ## Tech Stack
 
